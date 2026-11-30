@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunday Service · Mesas</title>
+
+<!-- Icono y modo app en el móvil -->
+<link rel="apple-touch-icon" href="icono.png">
+<link rel="icon" type="image/png" href="icono.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mesas">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#cddbe6">
+
+<style>
+  html, body { margin: 0; height: 100%; background: #cddbe6; }
+  iframe { display: block; border: 0; width: 100%; height: 100%; }
+  .aviso { font: 15px/1.5 system-ui, sans-serif; color: #2f2523; padding: 24px; max-width: 34em; }
+</style>
+</head>
+<body>
+<!--
+  PEGA AQUÍ ABAJO tu enlace de Apps Script (el que termina en /exec), entre las comillas.
+-->
+<script>
+  const APP_URL = "https://script.google.com/macros/s/AKfycbxuy-LL8sjtyfO1UGcoQn12CdZHtCI0GBkscxr8_2qBR30lrHmEGfS-E8UFl1alkz0A1g/exec";
+
+  if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(APP_URL)) {
+    const f = document.createElement('iframe');
+    f.src = APP_URL;
+    f.title = 'Sunday Service · Mesas';
+    f.allow = 'clipboard-write';
+    document.body.appendChild(f);
+  } else {
+    const p = document.createElement('p');
+    p.className = 'aviso';
+    p.textContent = 'Falta el enlace de la app. Edita index.html y pega tu enlace de Apps Script (termina en /exec) donde dice PEGA_AQUI_TU_ENLACE_EXEC.';
+    document.body.appendChild(p);
+  }
+</script>
+</body>
+</html>

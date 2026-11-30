@@ -1,0 +1,11 @@
+{
+  "name": "Sunday Service · Mesas",
+  "short_name": "Mesas",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#cddbe6",
+  "theme_color": "#cddbe6",
+  "icons": [
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
